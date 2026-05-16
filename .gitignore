@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+DOCUMENTOS_PDF/*
+DATA_INPUT/*
+DATA_INPUT/* >> .gitignore.gitkeep
