@@ -1,0 +1,38 @@
+
+================================================================================
+                    RESUMEN DEL PROCESO DE FILTRADO
+================================================================================
+Fecha: 2026-05-16 02:24:14
+
+FUENTES CONSULTADAS:
+1. QS World University Rankings: Latin America & Caribbean 2026
+   URL: https://www.topuniversities.com/latin-america-caribbean-overall?countries=ec
+   Total universidades ecuatorianas en QS: 26
+
+2. CACES - Consejo de Aseguramiento de la Calidad de la Educación Superior
+   URL: https://www.caces.gob.ec/listado-de-universidades-y-escuelas-politecnica/
+   Total universidades acreditadas: 63
+
+================================================================================
+                         RESULTADOS DEL FILTRADO
+================================================================================
+
+LÓGICA APLICADA: Exclusión (CACES - QS)
+
+✓ Universidades INCLUÍDAS (están en QS): 21
+✗ Universidades EXCLUÍDAS (no están en QS): 42
+
+Porcentaje de exclusión: 66.67%
+Porcentaje de inclusión: 33.33%
+
+================================================================================
+                              ARCHIVOS GENERADOS
+================================================================================
+1. qs_latam_2026_ecuador.csv - Lista completa QS
+2. caces_universidades_acreditadas.csv - Lista completa CACES
+3. 01_universidades_excluidas_qs.csv - Universidades excluidas (BASE PRINCIPAL)
+4. 01_universidades_incluidas_qs.csv - Universidades incluidas
+5. 01_comparacion_qs_caces.xlsx - Excel con todas las hojas
+6. proceso_descarga.log - Log del proceso
+
+================================================================================

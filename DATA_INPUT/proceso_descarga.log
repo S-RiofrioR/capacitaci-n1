@@ -1,0 +1,21 @@
+2026-05-16 02:24:09.053 | INFO     | __main__:main:347 - ================================================================================
+2026-05-16 02:24:09.054 | INFO     | __main__:main:348 - INICIANDO PROCESO DE DESCARGA Y FILTRADO DE UNIVERSIDADES
+2026-05-16 02:24:09.055 | INFO     | __main__:main:349 - ================================================================================
+2026-05-16 02:24:09.056 | INFO     | __main__:extraer_qs_latam:46 - Iniciando extracción de QS LATAM 2026...
+2026-05-16 02:24:09.709 | ERROR    | __main__:extraer_qs_latam:87 - Error extrayendo QS LATAM: 403 Client Error: Forbidden for url: https://www.topuniversities.com/latin-america-caribbean-overall?countries=ec
+2026-05-16 02:24:09.710 | INFO     | __main__:_cargar_qs_estatico:132 - Cargadas 26 universidades QS (datos estáticos)
+2026-05-16 02:24:09.712 | INFO     | __main__:extraer_caces:139 - Iniciando extracción de CACES...
+2026-05-16 02:24:13.210 | SUCCESS  | __main__:extraer_caces:168 - Total universidades CACES extraídas: 63
+2026-05-16 02:24:13.212 | INFO     | __main__:aplicar_logica_exclusion:200 - Aplicando lógica de exclusión...
+2026-05-16 02:24:13.215 | SUCCESS  | __main__:aplicar_logica_exclusion:233 - Universidades INCLUÍDAS (en QS): 21
+2026-05-16 02:24:13.216 | SUCCESS  | __main__:aplicar_logica_exclusion:234 - Universidades EXCLUÍDAS (no en QS): 42
+2026-05-16 02:24:13.218 | INFO     | __main__:guardar_resultados:253 - Guardando resultados...
+2026-05-16 02:24:13.270 | SUCCESS  | __main__:guardar_resultados:259 - QS guardado en: C:\Users\Oficina\Desktop\LISTA DE UNIVERSIDADES\DATA_INPUT\qs_latam_2026_ecuador.csv
+2026-05-16 02:24:13.276 | SUCCESS  | __main__:guardar_resultados:265 - CACES guardado en: C:\Users\Oficina\Desktop\LISTA DE UNIVERSIDADES\DATA_INPUT\caces_universidades_acreditadas.csv
+2026-05-16 02:24:13.282 | SUCCESS  | __main__:guardar_resultados:271 - EXCLUÍDAS guardadas en: C:\Users\Oficina\Desktop\LISTA DE UNIVERSIDADES\DATA_INPUT\01_universidades_excluidas_qs.csv
+2026-05-16 02:24:13.288 | SUCCESS  | __main__:guardar_resultados:277 - INCLUÍDAS guardadas en: C:\Users\Oficina\Desktop\LISTA DE UNIVERSIDADES\DATA_INPUT\01_universidades_incluidas_qs.csv
+2026-05-16 02:24:14.130 | SUCCESS  | __main__:guardar_resultados:287 - Excel completo guardado en: C:\Users\Oficina\Desktop\LISTA DE UNIVERSIDADES\DATA_INPUT\01_comparacion_qs_caces.xlsx
+2026-05-16 02:24:14.132 | SUCCESS  | __main__:_generar_resumen:341 - Resumen guardado en: C:\Users\Oficina\Desktop\LISTA DE UNIVERSIDADES\DATA_INPUT\01_resumen_proceso.txt
+2026-05-16 02:24:14.137 | INFO     | __main__:main:369 - ================================================================================
+2026-05-16 02:24:14.137 | SUCCESS  | __main__:main:370 - ✅ PROCESO COMPLETADO EXITOSAMENTE
+2026-05-16 02:24:14.138 | INFO     | __main__:main:371 - ================================================================================
